@@ -1,0 +1,15 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+
+# Local environment files
+.env
+.env.local
+
+# System/IDE files
+.DS_Store
+.vscode/
+.idea/
+.gemini/

@@ -1,0 +1,24 @@
+{
+  "name": "aster-row-rag-agent",
+  "version": "1.0.0",
+  "description": "Reliable RAG Support Agent for Aster & Row",
+  "type": "module",
+  "main": "src/server.ts",
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "dev": "tsx watch src/server.ts",
+    "eval": "tsx evaluation/run-eval.ts",
+    "test": "tsx src/test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.19.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.9",
+    "tsx": "^4.15.7",
+    "typescript": "^5.4.5"
+  }
+}
